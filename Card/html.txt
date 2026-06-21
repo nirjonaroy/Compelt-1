@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Homework </title>
+    <link rel="stylesheet" href="CSS/stule 2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <section class="Free">
+        <div class="card">
+            <div class="heading">
+                <h2> Free Plan </h2>
+                <p> For personal </p>
+            </div>        
+
+            <div class="heading">
+                <h2> $0 </h2>
+            </div>
+
+            <div class="list">
+                <ul>
+                    <li><i class="fa-solid fa-circle-check"></i>  1 users </li>
+                    <li><i class="fa-solid fa-circle-check"></i>  4 Web mails </li>
+                     <li><i class="fa-solid fa-circle-check"></i>  Fesponsive Website </li>
+                     <li><i class="fa-solid fa-circle-check"></i>  Free SSL </li>
+                </ul>
+            </div>
+
+            <button> Subscribe now </button>
+        </div> 
+        
+        <div class="card_1">
+            <div class="heading_1">
+                <h2> Basic Plan </h2>
+                <p> For small business </p>
+            </div>        
+
+            <div class="heading_1">
+                <h2> $29 </h2>
+            </div>
+
+            <div class="list_1">
+                <ul>
+                    <li><i class="fa-solid fa-circle-check"></i>  4 users </li>
+                    <li><i class="fa-solid fa-circle-check"></i>  10 Web mails </li>
+                     <li><i class="fa-solid fa-circle-check"></i>  Responsive Website </li>
+                     <li><i class="fa-solid fa-circle-check"></i>  Free SSL + SEO </li>
+                </ul>
+            </div>
+
+            <div class="Subscribe_1">
+                <button> Subscribe now </button>
+            </div>
+            
+        </div>  
+
+        <div class="card_2">
+            <div class="heading_2">
+                <h2> Free Plan </h2>
+                <p> For personal </p>
+            </div>        
+
+            <div class="heading_2">
+                <h2> $49 </h2>
+            </div>
+
+            <div class="list_2">
+                <ul>
+                    <li><i class="fa-solid fa-circle-check"></i>  1 users </li>
+                    <li><i class="fa-solid fa-circle-check"></i>  4 Web mails </li>
+                     <li><i class="fa-solid fa-circle-check"></i>  Fesponsive Website </li>
+                     <li><i class="fa-solid fa-circle-check"></i>  Free SSL </li>
+                </ul>
+            </div>
+
+            <div class="Subscribe_2">
+                <button> Subscribe now </button>
+            </div>
+        </div> 
+                               
+    </section>
+</body>
+</html>

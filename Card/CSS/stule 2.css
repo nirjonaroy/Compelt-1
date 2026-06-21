@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+
+body{
+    background:#ece8f4;
+    display: grid;
+    padding: 50px;
+}
+
+.Free{
+    display:grid;
+    gap:40px;
+    justify-content:center;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 10px;
+}
+
+.card{
+    width:320px;
+    background:#fff;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 5px 10px #7c7b7b;
+}
+
+.card h2{
+    font-size:50px;
+    color:#181e3f;
+    margin-bottom:5px;
+}
+
+.Subscribe{
+    color:#181e3f;
+    margin-bottom:25px;
+    font-size:40px;
+}
+
+.card ul{
+    list-style:none;
+    margin-bottom:35px;
+}
+
+.card ul li{
+    font-size:25px;
+    margin:14px 0;
+    color:#1f274d;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.card button{
+    width:80%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#1f274d;
+    color:#fff;
+    font-size:20px;
+}
+
+.card_1{
+    width:320px;
+    background:#0a0549;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 5px 10px #7c7b7b;
+}
+
+.card_1 h2{
+    font-size:50px;
+    color:#ffffff;
+    margin-bottom:5px;
+}
+
+.card_1 p{
+    color:#ffffff;
+}
+
+.Subscribe_1{
+    color:#ffffff;
+    margin-bottom:25px;
+    font-size:40px;
+}
+
+.card_1 ul{
+    list-style:none;
+    margin-bottom:35px;
+}
+
+.card_1 ul li{
+    font-size:25px;
+    margin:14px 0;
+    color:#ffffff;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.card_1 button{
+    width:80%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#ffffff;
+    color:#0a0549;
+    font-size:20px;
+}
+
+.card_2{
+    width:320px;
+    background:#fff;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 5px 10px #7c7b7b;
+}
+
+.card_2 h2{
+    font-size:50px;
+    color:#181e3f;
+    margin-bottom:5px;
+}
+
+.Subscribe_2{
+    color:#181e3f;
+    margin-bottom:25px;
+    font-size:40px;
+}
+
+.card_2 ul{
+    list-style:none;
+    margin-bottom:35px;
+}
+
+.card_2 ul li{
+    font-size:25px;
+    margin:14px 0;
+    color:#1f274d;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.card_2 button{
+    width:80%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#1f274d;
+    color:#fff;
+    font-size:20px;
+}
+
